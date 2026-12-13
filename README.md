@@ -4,7 +4,7 @@ An interactive 3D virtual tour of a nativity scene (_presepe_), built using **3D
 
 ## Live Demo
 
-Visit the live tour at: `https://<your-username>.github.io/presepe-3d/`
+Visit the live tour at: https://iguana-117.github.io/presepe-3d/
 
 ## Controls
 
